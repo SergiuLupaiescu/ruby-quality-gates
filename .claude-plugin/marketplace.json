@@ -1,0 +1,16 @@
+{
+  "name": "ruby-quality-gates",
+  "owner": {
+    "name": "Sergiu Lupaiescu"
+  },
+  "metadata": {
+    "description": "Quality gates that make AI-written Ruby self-correcting"
+  },
+  "plugins": [
+    {
+      "name": "ruby-quality-gates",
+      "source": "./",
+      "description": "Runs RuboCop and Reek on every Ruby file Claude edits, feeding findings back into context so the agent fixes its own smells."
+    }
+  ]
+}

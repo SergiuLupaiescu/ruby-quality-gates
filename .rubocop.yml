@@ -1,0 +1,10 @@
+AllCops:
+  TargetRubyVersion: 3.2
+  NewCops: enable
+
+# The hook is a single self-contained script; LF keeps it identical across platforms.
+Layout/EndOfLine:
+  EnforcedStyle: lf
+
+Layout/LineLength:
+  Max: 100

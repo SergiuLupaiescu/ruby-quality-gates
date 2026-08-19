@@ -1,0 +1,9 @@
+{
+  "name": "ruby-quality-gates",
+  "version": "0.1.0",
+  "description": "Makes Claude self-correcting on Ruby. Runs RuboCop and Reek on every file the agent edits and feeds the findings straight back into context, with each code smell mapped to the refactoring that resolves it.",
+  "author": {
+    "name": "Sergiu Lupaiescu"
+  },
+  "homepage": "https://github.com/sergiulupaiescu/ruby-quality-gates"
+}

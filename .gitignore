@@ -1,0 +1,10 @@
+# Analyzer output written during local runs
+*.json.tmp
+rc.json
+.rubocop_cache/
+
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

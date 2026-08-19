@@ -1,0 +1,17 @@
+{
+  "description": "ruby-quality-gates — runs RuboCop (server mode) and Reek on each edited Ruby file and feeds findings back into context",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "ruby \"${CLAUDE_PLUGIN_ROOT}/hooks/gate.rb\"",
+            "timeout": 20
+          }
+        ],
+        "matcher": "Edit|Write|MultiEdit|NotebookEdit"
+      }
+    ]
+  }
+}
